@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Vector515 from "@/public/vector-515.png";
+import discountBanner from "@/public/discount-banner.png";
 import { PartyPopper } from "lucide-react";
 
 interface AmountPaidProps {
@@ -28,7 +28,7 @@ export default function AmountPaid({
       {savings && savings > 0 && (
         <div className="relative rounded-lg p-3 sm:p-4 flex items-center gap-2 mb-2 sm:mb-3 overflow-hidden min-h-[60px] sm:min-h-[70px]">
           <Image
-            src={Vector515}
+            src={discountBanner}
             alt=""
             className="absolute inset-0 w-full h-full object-cover"
             fill
